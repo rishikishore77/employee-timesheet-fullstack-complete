@@ -1,0 +1,16 @@
+{
+  "name": "employee-timesheet-fullstack",
+  "version": "1.0.0",
+  "description": "Employee Timesheet Management System - Full Stack",
+  "scripts": {
+    "install-all": "pip install -r requirements.txt && cd frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "python app.py",
+    "dev-frontend": "cd frontend && npm start",
+    "dev-backend": "python app.py",
+    "setup": "python scripts/setup_db.py"
+  },
+  "keywords": ["timesheet", "employee", "management", "flask", "react"],
+  "author": "Your Name",
+  "license": "MIT"
+}
